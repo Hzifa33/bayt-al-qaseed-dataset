@@ -72,28 +72,42 @@
 
 ## <img src="assets/icons/download.svg" width="22" height="22" alt="" /> &nbsp;الصيغ المتوفرة والتحميل
 
-جميع ملفات الإصدار **`v1.0.0`** متاحة للتحميل المباشر مع بصمات التحقّق `SHA-256` في [صفحة الإصدار](https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/tag/v1.0.0):
+جميع ملفات الإصدار **`v1.0.0`** متاحة للتحميل المباشر مع بصمات التحقّق `SHA-256` في [صفحة الإصدار](https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/tag/v1.0.0) — اضغط على أيّ بطاقةٍ للتحميل الفوري:
 
 <div align="center">
 
 <p>
-  <a href="https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/tag/v1.0.0"><img src="assets/badges/dl-all.png" width="149" height="28" alt="جميع الصيغ v1.0.0" /></a>
-  <a href="https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/bayt-al-qaseed-plain.db.xz"><img src="assets/badges/dl-sqlite.png" width="169" height="28" alt="تحميل SQLite — 189 MB" /></a>
-  <a href="https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/poems.jsonl.zst"><img src="assets/badges/dl-jsonl.png" width="170" height="28" alt="تحميل JSONL — 167 MB" /></a>
-  <a href="https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/poems.parquet"><img src="assets/badges/dl-parquet.png" width="177" height="28" alt="تحميل Parquet — 162 MB" /></a>
+  <a href="https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/bayt-al-qaseed-plain.db.xz"><img src="assets/cards/fmt-sqlite.png" width="260" height="124" alt="SQLite القياسية — 189 MB" /></a>
+  <a href="https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/poems.jsonl.zst"><img src="assets/cards/fmt-jsonl.png" width="260" height="124" alt="JSONL — 167 MB" /></a>
+  <a href="https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/poems.parquet"><img src="assets/cards/fmt-parquet.png" width="260" height="124" alt="Apache Parquet — 162 MB" /></a>
+  <a href="https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/poems-by-era-json.tar.zst"><img src="assets/cards/fmt-json.png" width="260" height="124" alt="JSON بالعصور — 162 MB" /></a>
+  <a href="https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/poems.csv.zst"><img src="assets/cards/fmt-csv.png" width="260" height="124" alt="CSV و SQL — 153 MB" /></a>
+  <a href="https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/corpus-plain-text.txt.zst"><img src="assets/cards/fmt-text.png" width="260" height="124" alt="النصّ الصريح — 149 MB" /></a>
 </p>
 
 </div>
 
-| الصيغة | الملفات | الحجم | الاستخدام الأنسب |
-|---|---|---:|---|
-| **SQLite القياسية** | `bayt-al-qaseed-plain.db.xz` | `189 MB` | التطبيقات والخوادم والبحث النصّي الفوري `FTS5` بنص `UTF-8` صريح |
-| **SQLite المضغوطة** | `bayt-al-qaseed-compact.db.xz` | `181 MB` | تطبيقات الهواتف والبيئات محدودة المساحة |
-| **JSONL** | `poems.jsonl.zst` · `verses.jsonl.zst` · `poets.jsonl.gz` | `167` / `175` / `7.5 MB` | القراءة المتدفّقة، `Node.js`، `MongoDB`، والفهرسة |
-| **JSON** | `poems-by-era-json.tar.zst` · `poets.json.gz` · `taxonomies.json` | `162` / `7.5 MB` | تطبيقات الويب وتحميل كلّ عصرٍ أدبي على حدة |
-| **Apache Parquet** | `poems.parquet` · `verses.parquet` · `poets.parquet` | `162` / `165` / `6.5 MB` | `DuckDB`، `Pandas`، `Polars`، و`Hugging Face Datasets` |
-| **CSV** | `poems.csv.zst` · `verses.csv.zst` · `poets.csv.gz` | `153` / `161` / `7.2 MB` | الاستيراد إلى `PostgreSQL` و`MySQL` وأدوات التحليل |
-| **النصّ الصريح** | `corpus-plain-text.txt.zst` | `149 MB` | تدريب النماذج اللغوية ومعالجة النصوص العربية |
+<details>
+<summary><img src="assets/icons/package.svg" width="16" height="16" alt="" /> &nbsp;<b>عرض قائمة جميع ملفات الإصدار (١٩ ملفاً)</b></summary>
+
+- **قواعد SQLite:**
+  - [`bayt-al-qaseed-plain.db.xz`](https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/bayt-al-qaseed-plain.db.xz) (`189 MB`) — نصّ `UTF-8` صريح مع فهارس البحث الفوري `FTS5`.
+  - [`bayt-al-qaseed-compact.db.xz`](https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/bayt-al-qaseed-compact.db.xz) (`181 MB`) — النسخة المضغوطة للهواتف.
+- **ملفات JSONL (للقراءة المتدفّقة):**
+  - [`poems.jsonl.zst`](https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/poems.jsonl.zst) (`167 MB`) — القصائد الكاملة.
+  - [`verses.jsonl.zst`](https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/verses.jsonl.zst) (`175 MB`) — ٥٫٦٢ مليون بيت (سطر لكل بيت).
+  - [`poets.jsonl.gz`](https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/poets.jsonl.gz) (`7.5 MB`) — الشعراء وسيرهم الذاتية.
+- **ملفات JSON:**
+  - [`poems-by-era-json.tar.zst`](https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/poems-by-era-json.tar.zst) (`162 MB`) — ١٣ ملفاً مستقلاً حسب العصر.
+  - [`poets.json.gz`](https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/poets.json.gz) (`7.5 MB`) · [`taxonomies.json`](https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/taxonomies.json) · [`featured_verses.json`](https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/featured_verses.json).
+- **ملفات Apache Parquet:**
+  - [`poems.parquet`](https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/poems.parquet) (`162 MB`) · [`verses.parquet`](https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/verses.parquet) (`165 MB`) · [`poets.parquet`](https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/poets.parquet) (`6.5 MB`).
+- **ملفات CSV:**
+  - [`poems.csv.zst`](https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/poems.csv.zst) (`153 MB`) · [`verses.csv.zst`](https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/verses.csv.zst) (`161 MB`) · [`poets.csv.gz`](https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/poets.csv.gz) (`7.2 MB`) · [`featured_verses.csv`](https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/featured_verses.csv).
+- **النصّ الصريح والتحقّق:**
+  - [`corpus-plain-text.txt.zst`](https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/corpus-plain-text.txt.zst) (`149 MB`) · [`manifest.json`](https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/manifest.json) · [`SHA256SUMS.txt`](https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/SHA256SUMS.txt).
+
+</details>
 
 > <img src="assets/icons/book-open.svg" width="16" height="16" alt="" /> &nbsp;للتفاصيل وأوامر فكّ الضغط والتحقّق، راجع [دليل الصيغ](docs/FORMATS.md) ومواصفة [الترميز والتطبيع](docs/ENCODING.md).
 

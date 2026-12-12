@@ -4,22 +4,26 @@
 
 يُنشر كلّ إصدار من قاعدة بيانات **بيت القصيد** بعدّة صيغٍ قياسية مرفقة بملفّ `manifest.json` وبصمات `SHA256SUMS.txt`.
 
-## جدول الملفات
+## قواعد SQLite
+- **`bayt-al-qaseed-plain.db.xz`** (`189 MB`) — جميع الجداول بنصٍّ عربي صريح (`UTF-8`) وفهارس بحث نصّي فوري (`FTS5`).
+- **`bayt-al-qaseed-compact.db.xz`** (`181 MB`) — نسخة الهواتف المضغوطة بترميز البايت الواحد.
 
-| الملف | الصيغة | المحتوى |
-|---|---|---|
-| `bayt-al-qaseed-plain.db.xz` | `SQLite 3` (`UTF-8` + `FTS5`) | جميع الجداول بنصٍّ عربي صريح وفهارس بحث نصّي جاهزة |
-| `bayt-al-qaseed-compact.db.xz` | `SQLite 3` مضغوطة | نسخة الهواتف المضغوطة بترميز البايت الواحد |
-| `poems.jsonl.zst` | `JSONL` مضغوط بـ `Zstd` | ٣٣٨٬١٣٤ قصيدة مع الأبيات والتصنيفات الكاملة |
-| `verses.jsonl.zst` | `JSONL` مضغوط بـ `Zstd` | ٥٬٦٢٦٬٣٣٦ سطراً (بيتٌ واحد في كلّ سطر) |
-| `poets.jsonl.gz` | `JSONL` مضغوط بـ `Gzip` | ١٧٬٢٤٤ شاعراً مع السير الذاتية المفكوكة |
-| `poems-by-era-json.tar.zst` | أرشيف `JSON` | ١٣ ملفّ `JSON` مستقلاً حسب العصر الأدبي |
-| `poets.json.gz` | مصفوفة `JSON` | جميع الشعراء في ملفّ واحد |
-| `taxonomies.json` | `JSON` | العصور والبحور والقوافي والأغراض وأطلس المشاعر |
-| `featured_verses.json` / `.csv` | `JSON` و`CSV` | ١٧٢ بيتاً من عيون الشعر العربي |
-| `poems.parquet` · `verses.parquet` · `poets.parquet` | `Apache Parquet` | تخزين عمودي للاستعلام السريع والتحليل والنماذج |
-| `poems.csv.zst` · `verses.csv.zst` · `poets.csv.gz` | `CSV` (`UTF-8`) | جداول قياسية للاستيراد في `PostgreSQL` و`MySQL` |
-| `corpus-plain-text.txt.zst` | نصّ صريح (`UTF-8`) | متن القصائد منسّقاً لتدريب النماذج اللغوية |
+## ملفات JSONL
+- **`poems.jsonl.zst`** (`167 MB`) — ٣٣٨٬١٣٤ قصيدة مع الأبيات والتصنيفات الكاملة.
+- **`verses.jsonl.zst`** (`175 MB`) — ٥٬٦٢٦٬٣٣٦ سطراً (بيتٌ واحد في كلّ سطر).
+- **`poets.jsonl.gz`** (`7.5 MB`) — ١٧٬٢٤٤ شاعراً مع السير الذاتية المفكوكة.
+
+## ملفات JSON
+- **`poems-by-era-json.tar.zst`** (`162 MB`) — ١٣ ملفّ `JSON` مستقلاً حسب العصر الأدبي.
+- **`poets.json.gz`** (`7.5 MB`) — جميع الشعراء في مصفوفة واحدة.
+- **`taxonomies.json`** و**`featured_verses.json`** — العصور والبحور والقوافي والأغراض وأطلس المشاعر و١٧٢ من عيون الشعر.
+
+## ملفات Apache Parquet
+- **`poems.parquet`** (`162 MB`) · **`verses.parquet`** (`165 MB`) · **`poets.parquet`** (`6.5 MB`) — تخزين عمودي للاستعلام السريع والتحليل والنماذج.
+
+## ملفات CSV والنصّ الصريح
+- **`poems.csv.zst`** (`153 MB`) · **`verses.csv.zst`** (`161 MB`) · **`poets.csv.gz`** (`7.2 MB`) · **`featured_verses.csv`** — جداول قياسية للاستيراد في `PostgreSQL` و`MySQL`.
+- **`corpus-plain-text.txt.zst`** (`149 MB`) — متن القصائد منسّقاً لتدريب النماذج اللغوية.
 
 ## أوامر فكّ الضغط والتحقّق
 

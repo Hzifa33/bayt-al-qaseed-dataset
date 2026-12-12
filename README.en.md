@@ -26,15 +26,32 @@ Lightweight reference tables (`data/taxonomies/`) and a 100-poem sample (`sample
 
 ## Release Formats (`v1.0.0`)
 
-| Format | Files | Size | Best For |
-|---|---|---:|---|
-| **SQLite (UTF-8 + FTS5)** | `bayt-al-qaseed-plain.db.xz` | `189 MB` | Apps, servers, and full-text Arabic search |
-| **SQLite (Compact)** | `bayt-al-qaseed-compact.db.xz` | `181 MB` | Mobile and storage-constrained environments |
-| **JSONL** | `poems.jsonl.zst`, `verses.jsonl.zst`, `poets.jsonl.gz` | `167` / `175` / `7.5 MB` | Streaming, Node.js, MongoDB, indexing |
-| **JSON** | `poems-by-era-json.tar.zst`, `poets.json.gz`, `taxonomies.json` | `162` / `7.5 MB` | Web apps and loading individual eras |
-| **Apache Parquet** | `poems.parquet`, `verses.parquet`, `poets.parquet` | `162` / `165` / `6.5 MB` | DuckDB, Pandas, Polars, Hugging Face Datasets |
-| **CSV** | `poems.csv.zst`, `verses.csv.zst`, `poets.csv.gz` | `153` / `161` / `7.2 MB` | PostgreSQL `COPY`, MySQL, analytics |
-| **Plain Text** | `corpus-plain-text.txt.zst` | `149 MB` | Arabic NLP and language model training |
+Click any format card below to download directly, or browse all 19 verified files on the [v1.0.0 Release Page](https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/tag/v1.0.0):
+
+<div align="center">
+
+<p>
+  <a href="https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/bayt-al-qaseed-plain.db.xz"><img src="assets/cards/en/fmt-sqlite.png" width="260" height="124" alt="SQLite (UTF-8) — 189 MB" /></a>
+  <a href="https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/poems.jsonl.zst"><img src="assets/cards/en/fmt-jsonl.png" width="260" height="124" alt="JSONL — 167 MB" /></a>
+  <a href="https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/poems.parquet"><img src="assets/cards/en/fmt-parquet.png" width="260" height="124" alt="Apache Parquet — 162 MB" /></a>
+  <a href="https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/poems-by-era-json.tar.zst"><img src="assets/cards/en/fmt-json.png" width="260" height="124" alt="JSON by Era — 162 MB" /></a>
+  <a href="https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/poems.csv.zst"><img src="assets/cards/en/fmt-csv.png" width="260" height="124" alt="CSV & SQL — 153 MB" /></a>
+  <a href="https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/corpus-plain-text.txt.zst"><img src="assets/cards/en/fmt-text.png" width="260" height="124" alt="Plain Text — 149 MB" /></a>
+</p>
+
+</div>
+
+<details>
+<summary><b>View all 19 release assets</b></summary>
+
+- **SQLite:** [`bayt-al-qaseed-plain.db.xz`](https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/bayt-al-qaseed-plain.db.xz) (`189 MB`) · [`bayt-al-qaseed-compact.db.xz`](https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/bayt-al-qaseed-compact.db.xz) (`181 MB`)
+- **JSONL:** [`poems.jsonl.zst`](https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/poems.jsonl.zst) (`167 MB`) · [`verses.jsonl.zst`](https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/verses.jsonl.zst) (`175 MB`) · [`poets.jsonl.gz`](https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/poets.jsonl.gz) (`7.5 MB`)
+- **JSON:** [`poems-by-era-json.tar.zst`](https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/poems-by-era-json.tar.zst) (`162 MB`) · [`poets.json.gz`](https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/poets.json.gz) (`7.5 MB`) · [`taxonomies.json`](https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/taxonomies.json) · [`featured_verses.json`](https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/featured_verses.json)
+- **Parquet:** [`poems.parquet`](https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/poems.parquet) (`162 MB`) · [`verses.parquet`](https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/verses.parquet) (`165 MB`) · [`poets.parquet`](https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/poets.parquet) (`6.5 MB`)
+- **CSV:** [`poems.csv.zst`](https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/poems.csv.zst) (`153 MB`) · [`verses.csv.zst`](https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/verses.csv.zst) (`161 MB`) · [`poets.csv.gz`](https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/poets.csv.gz) (`7.2 MB`) · [`featured_verses.csv`](https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/featured_verses.csv)
+- **Plain Text & Metadata:** [`corpus-plain-text.txt.zst`](https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/corpus-plain-text.txt.zst) (`149 MB`) · [`manifest.json`](https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/manifest.json) · [`SHA256SUMS.txt`](https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/download/v1.0.0/SHA256SUMS.txt)
+
+</details>
 
 ## Quick Start
 
