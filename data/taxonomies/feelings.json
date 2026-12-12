@@ -1,0 +1,1018 @@
+[
+  {
+    "id": 1,
+    "slug": "alsurur",
+    "name": "السرور",
+    "wheel_term": "Happy",
+    "parent_slug": null,
+    "verse_count": 86418
+  },
+  {
+    "id": 2,
+    "slug": "almarah",
+    "name": "المرح",
+    "wheel_term": "Playful",
+    "parent_slug": "alsurur",
+    "verse_count": 8355
+  },
+  {
+    "id": 3,
+    "slug": "alsabwa",
+    "name": "الصبوة",
+    "wheel_term": "Aroused",
+    "parent_slug": "almarah",
+    "verse_count": 7297
+  },
+  {
+    "id": 4,
+    "slug": "alabath",
+    "name": "العبث",
+    "wheel_term": "Cheeky",
+    "parent_slug": "almarah",
+    "verse_count": 295
+  },
+  {
+    "id": 5,
+    "slug": "alrida",
+    "name": "الرضا",
+    "wheel_term": "Content",
+    "parent_slug": "alsurur",
+    "verse_count": 4153
+  },
+  {
+    "id": 6,
+    "slug": "alhurriya",
+    "name": "الحرية",
+    "wheel_term": "Free",
+    "parent_slug": "alrida",
+    "verse_count": 123
+  },
+  {
+    "id": 7,
+    "slug": "albahja",
+    "name": "البهجة",
+    "wheel_term": "Joyful",
+    "parent_slug": "alrida",
+    "verse_count": 1178
+  },
+  {
+    "id": 8,
+    "slug": "alihtimam",
+    "name": "الاهتمام",
+    "wheel_term": "Interested",
+    "parent_slug": "alsurur",
+    "verse_count": 363
+  },
+  {
+    "id": 9,
+    "slug": "alfudul",
+    "name": "الفضول",
+    "wheel_term": "Curious",
+    "parent_slug": "alihtimam",
+    "verse_count": 78
+  },
+  {
+    "id": 10,
+    "slug": "altasaul",
+    "name": "التساؤل",
+    "wheel_term": "Inquisitive",
+    "parent_slug": "alihtimam",
+    "verse_count": 139
+  },
+  {
+    "id": 11,
+    "slug": "alfakhr",
+    "name": "الفخر",
+    "wheel_term": "Proud",
+    "parent_slug": "alsurur",
+    "verse_count": 16207
+  },
+  {
+    "id": 12,
+    "slug": "alzafar",
+    "name": "الظفر",
+    "wheel_term": "Successful",
+    "parent_slug": "alfakhr",
+    "verse_count": 438
+  },
+  {
+    "id": 13,
+    "slug": "alitidad",
+    "name": "الاعتداد",
+    "wheel_term": "Confident",
+    "parent_slug": "alfakhr",
+    "verse_count": 2832
+  },
+  {
+    "id": 14,
+    "slug": "alqabul",
+    "name": "القبول",
+    "wheel_term": "Accepted",
+    "parent_slug": "alsurur",
+    "verse_count": 507
+  },
+  {
+    "id": 15,
+    "slug": "alijlal",
+    "name": "الإجلال",
+    "wheel_term": "Respected",
+    "parent_slug": "alqabul",
+    "verse_count": 425
+  },
+  {
+    "id": 16,
+    "slug": "altaqdir",
+    "name": "التقدير",
+    "wheel_term": "Valued",
+    "parent_slug": "alqabul",
+    "verse_count": 53
+  },
+  {
+    "id": 17,
+    "slug": "alizza",
+    "name": "العزة",
+    "wheel_term": "Powerful",
+    "parent_slug": "alsurur",
+    "verse_count": 2815
+  },
+  {
+    "id": 18,
+    "slug": "aliqdam",
+    "name": "الإقدام",
+    "wheel_term": "Courageous",
+    "parent_slug": "alizza",
+    "verse_count": 1310
+  },
+  {
+    "id": 19,
+    "slug": "alibda",
+    "name": "الإبداع",
+    "wheel_term": "Creative",
+    "parent_slug": "alizza",
+    "verse_count": 60
+  },
+  {
+    "id": 20,
+    "slug": "alsakina",
+    "name": "السكينة",
+    "wheel_term": "Peaceful",
+    "parent_slug": "alsurur",
+    "verse_count": 44350
+  },
+  {
+    "id": 21,
+    "slug": "alhubb",
+    "name": "الحب",
+    "wheel_term": "Loving",
+    "parent_slug": "alsakina",
+    "verse_count": 40830
+  },
+  {
+    "id": 22,
+    "slug": "alshukr",
+    "name": "الشكر",
+    "wheel_term": "Thankful",
+    "parent_slug": "alsakina",
+    "verse_count": 2939
+  },
+  {
+    "id": 23,
+    "slug": "althiqa",
+    "name": "الثقة",
+    "wheel_term": "Trusting",
+    "parent_slug": "alsurur",
+    "verse_count": 4467
+  },
+  {
+    "id": 24,
+    "slug": "alriqqa",
+    "name": "الرقة",
+    "wheel_term": "Sensitive",
+    "parent_slug": "althiqa",
+    "verse_count": 648
+  },
+  {
+    "id": 25,
+    "slug": "almawadda",
+    "name": "المودة",
+    "wheel_term": "Intimate",
+    "parent_slug": "althiqa",
+    "verse_count": 2019
+  },
+  {
+    "id": 26,
+    "slug": "altafaul",
+    "name": "التفاؤل",
+    "wheel_term": "Optimistic",
+    "parent_slug": "alsurur",
+    "verse_count": 4892
+  },
+  {
+    "id": 27,
+    "slug": "alamal",
+    "name": "الأمل",
+    "wheel_term": "Hopeful",
+    "parent_slug": "altafaul",
+    "verse_count": 4212
+  },
+  {
+    "id": 28,
+    "slug": "alilham",
+    "name": "الإلهام",
+    "wheel_term": "Inspired",
+    "parent_slug": "altafaul",
+    "verse_count": 25
+  },
+  {
+    "id": 29,
+    "slug": "altaajjub",
+    "name": "التعجب",
+    "wheel_term": "Surprised",
+    "parent_slug": null,
+    "verse_count": 11780
+  },
+  {
+    "id": 30,
+    "slug": "alirtiya",
+    "name": "الارتياع",
+    "wheel_term": "Startled",
+    "parent_slug": "altaajjub",
+    "verse_count": 1061
+  },
+  {
+    "id": 31,
+    "slug": "alsadma",
+    "name": "الصدمة",
+    "wheel_term": "Shocked",
+    "parent_slug": "alirtiya",
+    "verse_count": 125
+  },
+  {
+    "id": 32,
+    "slug": "aljaza",
+    "name": "الجزع",
+    "wheel_term": "Dismayed",
+    "parent_slug": "alirtiya",
+    "verse_count": 700
+  },
+  {
+    "id": 33,
+    "slug": "alhayra",
+    "name": "الحيرة",
+    "wheel_term": "Confused",
+    "parent_slug": "altaajjub",
+    "verse_count": 2368
+  },
+  {
+    "id": 34,
+    "slug": "khaybat-alzann",
+    "name": "خيبة الظن",
+    "wheel_term": "Disillusioned",
+    "parent_slug": "alhayra",
+    "verse_count": 1379
+  },
+  {
+    "id": 35,
+    "slug": "aliltibas",
+    "name": "الالتباس",
+    "wheel_term": "Perplexed",
+    "parent_slug": "alhayra",
+    "verse_count": 3
+  },
+  {
+    "id": 36,
+    "slug": "alinbihar",
+    "name": "الانبهار",
+    "wheel_term": "Amazed",
+    "parent_slug": "altaajjub",
+    "verse_count": 2491
+  },
+  {
+    "id": 37,
+    "slug": "aldhuhul",
+    "name": "الذهول",
+    "wheel_term": "Astonished",
+    "parent_slug": "alinbihar",
+    "verse_count": 40
+  },
+  {
+    "id": 38,
+    "slug": "alhayba",
+    "name": "الهيبة",
+    "wheel_term": "Awe",
+    "parent_slug": "alinbihar",
+    "verse_count": 295
+  },
+  {
+    "id": 39,
+    "slug": "alhamasa",
+    "name": "الحماسة",
+    "wheel_term": "Excited",
+    "parent_slug": "altaajjub",
+    "verse_count": 1792
+  },
+  {
+    "id": 40,
+    "slug": "altalahhuf",
+    "name": "التلهف",
+    "wheel_term": "Eager",
+    "parent_slug": "alhamasa",
+    "verse_count": 596
+  },
+  {
+    "id": 41,
+    "slug": "alnashat",
+    "name": "النشاط",
+    "wheel_term": "Energetic",
+    "parent_slug": "alhamasa",
+    "verse_count": 17
+  },
+  {
+    "id": 42,
+    "slug": "aldiq",
+    "name": "الضيق",
+    "wheel_term": "Bad",
+    "parent_slug": null,
+    "verse_count": 1190
+  },
+  {
+    "id": 43,
+    "slug": "alsaam",
+    "name": "السأم",
+    "wheel_term": "Bored",
+    "parent_slug": "aldiq",
+    "verse_count": 270
+  },
+  {
+    "id": 44,
+    "slug": "alfutur",
+    "name": "الفتور",
+    "wheel_term": "Indifferent",
+    "parent_slug": "alsaam",
+    "verse_count": 19
+  },
+  {
+    "id": 45,
+    "slug": "alkhumul",
+    "name": "الخمول",
+    "wheel_term": "Apathetic",
+    "parent_slug": "alsaam",
+    "verse_count": 12
+  },
+  {
+    "id": 46,
+    "slug": "alinshighal",
+    "name": "الانشغال",
+    "wheel_term": "Busy",
+    "parent_slug": "aldiq",
+    "verse_count": 275
+  },
+  {
+    "id": 47,
+    "slug": "aldaght",
+    "name": "الضغط",
+    "wheel_term": "Pressured",
+    "parent_slug": "alinshighal",
+    "verse_count": 101
+  },
+  {
+    "id": 48,
+    "slug": "alistijal",
+    "name": "الاستعجال",
+    "wheel_term": "Rushed",
+    "parent_slug": "alinshighal",
+    "verse_count": 77
+  },
+  {
+    "id": 49,
+    "slug": "alkarb",
+    "name": "الكرب",
+    "wheel_term": "Stressed",
+    "parent_slug": "aldiq",
+    "verse_count": 336
+  },
+  {
+    "id": 50,
+    "slug": "alinhak",
+    "name": "الإنهاك",
+    "wheel_term": "Overwhelmed",
+    "parent_slug": "alkarb",
+    "verse_count": 8
+  },
+  {
+    "id": 51,
+    "slug": "altaab",
+    "name": "التعب",
+    "wheel_term": "Tired",
+    "parent_slug": "aldiq",
+    "verse_count": 245
+  },
+  {
+    "id": 52,
+    "slug": "alwasan",
+    "name": "الوسن",
+    "wheel_term": "Sleepy",
+    "parent_slug": "altaab",
+    "verse_count": 40
+  },
+  {
+    "id": 53,
+    "slug": "alshurud",
+    "name": "الشرود",
+    "wheel_term": "Unfocussed",
+    "parent_slug": "altaab",
+    "verse_count": 1
+  },
+  {
+    "id": 54,
+    "slug": "alkhawf",
+    "name": "الخوف",
+    "wheel_term": "Fearful",
+    "parent_slug": null,
+    "verse_count": 8707
+  },
+  {
+    "id": 55,
+    "slug": "aldhur",
+    "name": "الذعر",
+    "wheel_term": "Scared",
+    "parent_slug": "alkhawf",
+    "verse_count": 255
+  },
+  {
+    "id": 56,
+    "slug": "qillat-alhila",
+    "name": "قلة الحيلة",
+    "wheel_term": "Helpless",
+    "parent_slug": "aldhur",
+    "verse_count": 119
+  },
+  {
+    "id": 57,
+    "slug": "alraw",
+    "name": "الروع",
+    "wheel_term": "Frightened",
+    "parent_slug": "aldhur",
+    "verse_count": 78
+  },
+  {
+    "id": 58,
+    "slug": "alqalaq",
+    "name": "القلق",
+    "wheel_term": "Anxious",
+    "parent_slug": "alkhawf",
+    "verse_count": 4456
+  },
+  {
+    "id": 59,
+    "slug": "alghamm",
+    "name": "الغم",
+    "wheel_term": "Overwhelmed",
+    "parent_slug": "alqalaq",
+    "verse_count": 95
+  },
+  {
+    "id": 60,
+    "slug": "alhamm",
+    "name": "الهم",
+    "wheel_term": "Worried",
+    "parent_slug": "alqalaq",
+    "verse_count": 2300
+  },
+  {
+    "id": 61,
+    "slug": "alwajal",
+    "name": "الوجل",
+    "wheel_term": "Insecure",
+    "parent_slug": "alkhawf",
+    "verse_count": 357
+  },
+  {
+    "id": 62,
+    "slug": "alnaqs",
+    "name": "النقص",
+    "wheel_term": "Inadequate",
+    "parent_slug": "alwajal",
+    "verse_count": 41
+  },
+  {
+    "id": 63,
+    "slug": "alsaghar",
+    "name": "الصغار",
+    "wheel_term": "Inferior",
+    "parent_slug": "alwajal",
+    "verse_count": 6
+  },
+  {
+    "id": 64,
+    "slug": "aldaf",
+    "name": "الضعف",
+    "wheel_term": "Weak",
+    "parent_slug": "alkhawf",
+    "verse_count": 257
+  },
+  {
+    "id": 65,
+    "slug": "alhawan",
+    "name": "الهوان",
+    "wheel_term": "Worthless",
+    "parent_slug": "aldaf",
+    "verse_count": 100
+  },
+  {
+    "id": 66,
+    "slug": "aldaala",
+    "name": "الضآلة",
+    "wheel_term": "Insignificant",
+    "parent_slug": "aldaf",
+    "verse_count": 16
+  },
+  {
+    "id": 67,
+    "slug": "alsadd",
+    "name": "الصد",
+    "wheel_term": "Rejected",
+    "parent_slug": "alkhawf",
+    "verse_count": 414
+  },
+  {
+    "id": 68,
+    "slug": "aliqsa",
+    "name": "الإقصاء",
+    "wheel_term": "Excluded",
+    "parent_slug": "alsadd",
+    "verse_count": 21
+  },
+  {
+    "id": 69,
+    "slug": "alkhashya",
+    "name": "الخشية",
+    "wheel_term": "Threatened",
+    "parent_slug": "alkhawf",
+    "verse_count": 59
+  },
+  {
+    "id": 70,
+    "slug": "alidtirab",
+    "name": "الاضطراب",
+    "wheel_term": "Nervous",
+    "parent_slug": "alkhashya",
+    "verse_count": 12
+  },
+  {
+    "id": 71,
+    "slug": "alinkishaf",
+    "name": "الانكشاف",
+    "wheel_term": "Exposed",
+    "parent_slug": "alkhashya",
+    "verse_count": 12
+  },
+  {
+    "id": 72,
+    "slug": "alghadab",
+    "name": "الغضب",
+    "wheel_term": "Angry",
+    "parent_slug": null,
+    "verse_count": 9366
+  },
+  {
+    "id": 73,
+    "slug": "alkhidhlan",
+    "name": "الخذلان",
+    "wheel_term": "Let down",
+    "parent_slug": "alghadab",
+    "verse_count": 2402
+  },
+  {
+    "id": 74,
+    "slug": "alghadr",
+    "name": "الغدر",
+    "wheel_term": "Betrayed",
+    "parent_slug": "alkhidhlan",
+    "verse_count": 871
+  },
+  {
+    "id": 75,
+    "slug": "alimtiad",
+    "name": "الامتعاض",
+    "wheel_term": "Resentful",
+    "parent_slug": "alkhidhlan",
+    "verse_count": 1602
+  },
+  {
+    "id": 76,
+    "slug": "aldhull",
+    "name": "الذل",
+    "wheel_term": "Humiliated",
+    "parent_slug": "alghadab",
+    "verse_count": 899
+  },
+  {
+    "id": 77,
+    "slug": "alizdira",
+    "name": "الازدراء",
+    "wheel_term": "Disrespected",
+    "parent_slug": "aldhull",
+    "verse_count": 402
+  },
+  {
+    "id": 78,
+    "slug": "alsukhriya",
+    "name": "السخرية",
+    "wheel_term": "Ridiculed",
+    "parent_slug": "aldhull",
+    "verse_count": 225
+  },
+  {
+    "id": 79,
+    "slug": "alhiqd",
+    "name": "الحقد",
+    "wheel_term": "Bitter",
+    "parent_slug": "alghadab",
+    "verse_count": 1076
+  },
+  {
+    "id": 80,
+    "slug": "alniqma",
+    "name": "النقمة",
+    "wheel_term": "Indignant",
+    "parent_slug": "alhiqd",
+    "verse_count": 785
+  },
+  {
+    "id": 81,
+    "slug": "alintihak",
+    "name": "الانتهاك",
+    "wheel_term": "Violated",
+    "parent_slug": "alhiqd",
+    "verse_count": 25
+  },
+  {
+    "id": 82,
+    "slug": "alsukht",
+    "name": "السخط",
+    "wheel_term": "Mad",
+    "parent_slug": "alghadab",
+    "verse_count": 895
+  },
+  {
+    "id": 83,
+    "slug": "alghayz",
+    "name": "الغيظ",
+    "wheel_term": "Furious",
+    "parent_slug": "alsukht",
+    "verse_count": 462
+  },
+  {
+    "id": 84,
+    "slug": "alghayra",
+    "name": "الغيرة",
+    "wheel_term": "Jealous",
+    "parent_slug": "alsukht",
+    "verse_count": 412
+  },
+  {
+    "id": 85,
+    "slug": "albatsh",
+    "name": "البطش",
+    "wheel_term": "Aggressive",
+    "parent_slug": "alghadab",
+    "verse_count": 493
+  },
+  {
+    "id": 86,
+    "slug": "alistifzaz",
+    "name": "الاستفزاز",
+    "wheel_term": "Provoked",
+    "parent_slug": "albatsh",
+    "verse_count": 83
+  },
+  {
+    "id": 87,
+    "slug": "aladawa",
+    "name": "العداوة",
+    "wheel_term": "Hostile",
+    "parent_slug": "albatsh",
+    "verse_count": 383
+  },
+  {
+    "id": 88,
+    "slug": "alihbat",
+    "name": "الإحباط",
+    "wheel_term": "Frustrated",
+    "parent_slug": "alghadab",
+    "verse_count": 329
+  },
+  {
+    "id": 89,
+    "slug": "alhanaq",
+    "name": "الحنق",
+    "wheel_term": "Infuriated",
+    "parent_slug": "alihbat",
+    "verse_count": 15
+  },
+  {
+    "id": 90,
+    "slug": "altabarrum",
+    "name": "التبرم",
+    "wheel_term": "Annoyed",
+    "parent_slug": "alihbat",
+    "verse_count": 296
+  },
+  {
+    "id": 91,
+    "slug": "aljafa",
+    "name": "الجفاء",
+    "wheel_term": "Distant",
+    "parent_slug": "alghadab",
+    "verse_count": 393
+  },
+  {
+    "id": 92,
+    "slug": "alintiwa",
+    "name": "الانطواء",
+    "wheel_term": "Withdrawn",
+    "parent_slug": "aljafa",
+    "verse_count": 74
+  },
+  {
+    "id": 93,
+    "slug": "altabalud",
+    "name": "التبلد",
+    "wheel_term": "Numb",
+    "parent_slug": "aljafa",
+    "verse_count": 3
+  },
+  {
+    "id": 94,
+    "slug": "alintiqad",
+    "name": "الانتقاد",
+    "wheel_term": "Critical",
+    "parent_slug": "alghadab",
+    "verse_count": 954
+  },
+  {
+    "id": 95,
+    "slug": "alshakk",
+    "name": "الشك",
+    "wheel_term": "Skeptical",
+    "parent_slug": "alintiqad",
+    "verse_count": 183
+  },
+  {
+    "id": 96,
+    "slug": "alistihana",
+    "name": "الاستهانة",
+    "wheel_term": "Dismissive",
+    "parent_slug": "alintiqad",
+    "verse_count": 628
+  },
+  {
+    "id": 97,
+    "slug": "alishmizaz",
+    "name": "الاشمئزاز",
+    "wheel_term": "Disgusted",
+    "parent_slug": null,
+    "verse_count": 4308
+  },
+  {
+    "id": 98,
+    "slug": "alistinkar",
+    "name": "الاستنكار",
+    "wheel_term": "Disapproving",
+    "parent_slug": "alishmizaz",
+    "verse_count": 3596
+  },
+  {
+    "id": 99,
+    "slug": "allawm",
+    "name": "اللوم",
+    "wheel_term": "Judgmental",
+    "parent_slug": "alistinkar",
+    "verse_count": 220
+  },
+  {
+    "id": 100,
+    "slug": "alkhajal",
+    "name": "الخجل",
+    "wheel_term": "Embarrassed",
+    "parent_slug": "alistinkar",
+    "verse_count": 375
+  },
+  {
+    "id": 101,
+    "slug": "alkhayba",
+    "name": "الخيبة",
+    "wheel_term": "Disappointed",
+    "parent_slug": "alishmizaz",
+    "verse_count": 290
+  },
+  {
+    "id": 102,
+    "slug": "alistifza",
+    "name": "الاستفظاع",
+    "wheel_term": "Appalled",
+    "parent_slug": "alkhayba",
+    "verse_count": 168
+  },
+  {
+    "id": 103,
+    "slug": "altaqazzuz",
+    "name": "التقزز",
+    "wheel_term": "Revolted",
+    "parent_slug": "alkhayba",
+    "verse_count": 12
+  },
+  {
+    "id": 104,
+    "slug": "alistiqbah",
+    "name": "الاستقباح",
+    "wheel_term": "Awful",
+    "parent_slug": "alishmizaz",
+    "verse_count": 123
+  },
+  {
+    "id": 105,
+    "slug": "alghathayan",
+    "name": "الغثيان",
+    "wheel_term": "Nauseated",
+    "parent_slug": "alistiqbah",
+    "verse_count": 1
+  },
+  {
+    "id": 106,
+    "slug": "albughd",
+    "name": "البغض",
+    "wheel_term": "Detestable",
+    "parent_slug": "alistiqbah",
+    "verse_count": 106
+  },
+  {
+    "id": 107,
+    "slug": "alnufur",
+    "name": "النفور",
+    "wheel_term": "Repelled",
+    "parent_slug": "alishmizaz",
+    "verse_count": 146
+  },
+  {
+    "id": 108,
+    "slug": "alhawl",
+    "name": "الهول",
+    "wheel_term": "Horrified",
+    "parent_slug": "alnufur",
+    "verse_count": 50
+  },
+  {
+    "id": 109,
+    "slug": "altaraddud",
+    "name": "التردد",
+    "wheel_term": "Hesitant",
+    "parent_slug": "alnufur",
+    "verse_count": 17
+  },
+  {
+    "id": 110,
+    "slug": "alhuzn",
+    "name": "الحزن",
+    "wheel_term": "Sad",
+    "parent_slug": null,
+    "verse_count": 48857
+  },
+  {
+    "id": 111,
+    "slug": "alalam",
+    "name": "الألم",
+    "wheel_term": "Hurt",
+    "parent_slug": "alhuzn",
+    "verse_count": 3354
+  },
+  {
+    "id": 112,
+    "slug": "alharaj",
+    "name": "الحرج",
+    "wheel_term": "Embarrassed",
+    "parent_slug": "alalam",
+    "verse_count": 19
+  },
+  {
+    "id": 113,
+    "slug": "alkaaba",
+    "name": "الكآبة",
+    "wheel_term": "Depressed",
+    "parent_slug": "alhuzn",
+    "verse_count": 153
+  },
+  {
+    "id": 114,
+    "slug": "alinkisar",
+    "name": "الانكسار",
+    "wheel_term": "Inferior",
+    "parent_slug": "alkaaba",
+    "verse_count": 7
+  },
+  {
+    "id": 115,
+    "slug": "alfaragh",
+    "name": "الفراغ",
+    "wheel_term": "Empty",
+    "parent_slug": "alkaaba",
+    "verse_count": 1
+  },
+  {
+    "id": 116,
+    "slug": "aldhanb",
+    "name": "الذنب",
+    "wheel_term": "Guilty",
+    "parent_slug": "alhuzn",
+    "verse_count": 1471
+  },
+  {
+    "id": 117,
+    "slug": "alkhizy",
+    "name": "الخزي",
+    "wheel_term": "Ashamed",
+    "parent_slug": "aldhanb",
+    "verse_count": 75
+  },
+  {
+    "id": 118,
+    "slug": "alnadam",
+    "name": "الندم",
+    "wheel_term": "Remorseful",
+    "parent_slug": "aldhanb",
+    "verse_count": 1213
+  },
+  {
+    "id": 119,
+    "slug": "alyas",
+    "name": "اليأس",
+    "wheel_term": "Despair",
+    "parent_slug": "alhuzn",
+    "verse_count": 7200
+  },
+  {
+    "id": 120,
+    "slug": "alasa",
+    "name": "الأسى",
+    "wheel_term": "Grief",
+    "parent_slug": "alyas",
+    "verse_count": 5992
+  },
+  {
+    "id": 121,
+    "slug": "alajz",
+    "name": "العجز",
+    "wheel_term": "Powerless",
+    "parent_slug": "alyas",
+    "verse_count": 241
+  },
+  {
+    "id": 122,
+    "slug": "alwahn",
+    "name": "الوهن",
+    "wheel_term": "Vulnerable",
+    "parent_slug": "alhuzn",
+    "verse_count": 425
+  },
+  {
+    "id": 123,
+    "slug": "aldaym",
+    "name": "الضيم",
+    "wheel_term": "Victimised",
+    "parent_slug": "alwahn",
+    "verse_count": 166
+  },
+  {
+    "id": 124,
+    "slug": "alhashasha",
+    "name": "الهشاشة",
+    "wheel_term": "Fragile",
+    "parent_slug": "alwahn",
+    "verse_count": 2
+  },
+  {
+    "id": 125,
+    "slug": "alwahsha",
+    "name": "الوحشة",
+    "wheel_term": "Lonely",
+    "parent_slug": "alhuzn",
+    "verse_count": 1923
+  },
+  {
+    "id": 126,
+    "slug": "aluzla",
+    "name": "العزلة",
+    "wheel_term": "Isolated",
+    "parent_slug": "alwahsha",
+    "verse_count": 106
+  },
+  {
+    "id": 127,
+    "slug": "alhajr",
+    "name": "الهجر",
+    "wheel_term": "Abandoned",
+    "parent_slug": "alwahsha",
+    "verse_count": 616
+  }
+]

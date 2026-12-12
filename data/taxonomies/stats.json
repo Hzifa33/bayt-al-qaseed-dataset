@@ -1,0 +1,19 @@
+{
+  "release_tag": "v1.0.0",
+  "generated_at_utc": "2026-12-12T01:52:26.191569+00:00",
+  "source_repository": "https://github.com/Hzifa33/bayt-al-qaseed",
+  "dataset_repository": "https://github.com/Hzifa33/bayt-al-qaseed-dataset",
+  "counts": {
+    "verses": 5626336,
+    "poems": 338134,
+    "poets": 17244,
+    "eras": 13,
+    "meters": 47,
+    "rhymes": 33,
+    "themes": 10,
+    "poem_types": 3,
+    "collections": 1,
+    "feelings": 127,
+    "featured_verses": 172
+  }
+}

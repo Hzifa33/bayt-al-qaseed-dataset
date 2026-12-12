@@ -1,0 +1,106 @@
+[
+  {
+    "id": 1,
+    "slug": "jahili",
+    "name": "الجاهلي",
+    "display_order": 1,
+    "poet_count": 1036,
+    "poem_count": 5231
+  },
+  {
+    "id": 2,
+    "slug": "mukhadram",
+    "name": "مخضرم",
+    "display_order": 2,
+    "poet_count": 70,
+    "poem_count": 4330
+  },
+  {
+    "id": 3,
+    "slug": "islami",
+    "name": "الإسلامي",
+    "display_order": 3,
+    "poet_count": 585,
+    "poem_count": 2286
+  },
+  {
+    "id": 4,
+    "slug": "umawi",
+    "name": "الأموي",
+    "display_order": 4,
+    "poet_count": 483,
+    "poem_count": 10523
+  },
+  {
+    "id": 5,
+    "slug": "abbasi",
+    "name": "العباسي",
+    "display_order": 5,
+    "poet_count": 1094,
+    "poem_count": 35034
+  },
+  {
+    "id": 6,
+    "slug": "andalusi",
+    "name": "الأندلسي",
+    "display_order": 6,
+    "poet_count": 602,
+    "poem_count": 11320
+  },
+  {
+    "id": 7,
+    "slug": "fatimi",
+    "name": "الفاطمي",
+    "display_order": 7,
+    "poet_count": 646,
+    "poem_count": 11471
+  },
+  {
+    "id": 8,
+    "slug": "ayyubi",
+    "name": "الأيوبي",
+    "display_order": 8,
+    "poet_count": 153,
+    "poem_count": 9050
+  },
+  {
+    "id": 9,
+    "slug": "mamluki",
+    "name": "المملوكي",
+    "display_order": 9,
+    "poet_count": 259,
+    "poem_count": 16699
+  },
+  {
+    "id": 10,
+    "slug": "uthmani",
+    "name": "العثماني",
+    "display_order": 10,
+    "poet_count": 228,
+    "poem_count": 12425
+  },
+  {
+    "id": 11,
+    "slug": "hadith",
+    "name": "الحديث",
+    "display_order": 11,
+    "poet_count": 9926,
+    "poem_count": 200108
+  },
+  {
+    "id": 12,
+    "slug": "muasir",
+    "name": "المعاصر",
+    "display_order": 12,
+    "poet_count": 841,
+    "poem_count": 8611
+  },
+  {
+    "id": 13,
+    "slug": "unknown",
+    "name": "غير مصنّف",
+    "display_order": 13,
+    "poet_count": 1321,
+    "poem_count": 11046
+  }
+]
