@@ -1,0 +1,170 @@
+name: Build & Publish Multi-Format Dataset Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: "Release tag to publish (e.g. v1.0.0)"
+        required: true
+        default: "v1.0.0"
+      source_tag:
+        description: "Source release tag in Hzifa33/bayt-al-qaseed"
+        required: true
+        default: "corpus-expanded-v1"
+      commit_samples:
+        description: "Commit updated lightweight taxonomies, manifest & samples to main"
+        type: boolean
+        default: true
+      publish_release:
+        description: "Create or update the GitHub Release with all converted assets"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dataset-build-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build-and-publish:
+    name: Export, Verify & Publish All Formats
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Free disk space on runner
+        run: |
+          df -h
+          sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/lib/android || true
+          df -h
+
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install conversion dependencies (PyArrow, Zstandard, xz, zstd)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq xz-utils zstd sqlite3
+          python3 -m pip install --upgrade pip
+          pip install --no-cache-dir pyarrow zstandard
+
+      - name: Download official corpus from Hzifa33/bayt-al-qaseed
+        env:
+          SOURCE_TAG: ${{ inputs.source_tag || 'corpus-expanded-v1' }}
+        run: |
+          mkdir -p downloads
+          URL="https://github.com/Hzifa33/bayt-al-qaseed/releases/download/${SOURCE_TAG}/bayt_qafiyah_merged.db.xz"
+          echo "Downloading ${URL}..."
+          curl -fSL --retry 3 --retry-delay 5 -o downloads/bayt_qafiyah_merged.db.xz "$URL"
+          ls -lh downloads/bayt_qafiyah_merged.db.xz
+
+      - name: Convert database into all developer formats
+        env:
+          RELEASE_TAG: ${{ inputs.release_tag || 'v1.0.0' }}
+        run: |
+          python3 scripts/export_formats.py \
+            --input downloads/bayt_qafiyah_merged.db.xz \
+            --dist dist \
+            --repo-root . \
+            --tag "$RELEASE_TAG" \
+            --repo "${{ github.repository }}" \
+            --sample-limit 100
+          ls -lh dist/
+
+      - name: Verify exported formats, row counts, FTS5 search & SHA-256 checksums
+        run: |
+          python3 scripts/verify_exports.py --dist dist --repo-root .
+
+      - name: Commit lightweight taxonomies, samples & manifest to repository
+        if: ${{ inputs.commit_samples != false }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/taxonomies/ data/manifest.json samples/
+          if git diff --cached --quiet; then
+            echo "No changes in taxonomies/samples/manifest."
+          else
+            git commit -m "chore(data): update taxonomies, manifest & samples for ${{ inputs.release_tag || 'v1.0.0' }} [skip ci]"
+            git push origin HEAD:main
+          fi
+
+      - name: Generate Release Notes & Step Summary
+        env:
+          RELEASE_TAG: ${{ inputs.release_tag || 'v1.0.0' }}
+        run: |
+          python3 - <<'PY'
+          import json, os
+          from pathlib import Path
+
+          m = json.loads(Path("dist/manifest.json").read_text(encoding="utf-8"))
+          c = m["counts"]
+          tag = os.environ["RELEASE_TAG"]
+
+          lines = [
+              f"## خزانة بيت القصيد — الإصدار المفتوح `{tag}`",
+              "",
+              f"حزمة بيانات الشعر العربي المفتوحة للمطوّرين وباحثي الذكاء الاصطناعي، مبنية ومُحقّقة آلياً من مستودع **[Hzifa33/bayt-al-qaseed](https://github.com/Hzifa33/bayt-al-qaseed)**.",
+              "",
+              f"- **الأبيات الشعرية:** `{c['verses']:,}` بيتاً",
+              f"- **القصائد الكاملة:** `{c['poems']:,}` قصيدة",
+              f"- **الشعراء والشاعرات:** `{c['poets']:,}` شاعراً",
+              f"- **التصنيفات:** `{c['eras']}` عصراً · `{c['meters']}` بحراً · `{c['rhymes']}` رويّاً · `{c['themes']}` أغراض · `{c['feelings']}` شعوراً · `{c['featured_verses']}` من عيون الشعر",
+              "",
+              "### الملفات المتوفرة في هذا الإصدار",
+              "",
+              "| الملف | الحجم | بصمة التحقّق `SHA-256` (أول 16 خانة) |",
+              "|---|---:|---|",
+          ]
+          for a in m["assets"]:
+              lines.append(f"| `{a['name']}` | `{a['size_mb']:.2f} MB` | `{a['sha256'][:16]}…` |")
+          lines += [
+              "",
+              "### التحقّق من سلامة الملفات بعد التحميل",
+              "```bash",
+              "sha256sum -c SHA256SUMS.txt",
+              "```",
+          ]
+          notes = "\n".join(lines) + "\n"
+          Path("dist/RELEASE_NOTES.md").write_text(notes, encoding="utf-8")
+
+          summary = os.environ.get("GITHUB_STEP_SUMMARY")
+          if summary:
+              with open(summary, "a", encoding="utf-8") as sf:
+                  sf.write(notes)
+          PY
+
+      - name: Publish GitHub Release with all format assets
+        if: ${{ inputs.publish_release != false }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RELEASE_TAG: ${{ inputs.release_tag || 'v1.0.0' }}
+        run: |
+          if gh release view "$RELEASE_TAG" >/dev/null 2>&1; then
+            echo "Updating existing release $RELEASE_TAG..."
+            gh release edit "$RELEASE_TAG" \
+              --title "خزانة بيت القصيد — Open Arabic Poetry Dataset (${RELEASE_TAG})" \
+              --notes-file dist/RELEASE_NOTES.md
+          else
+            echo "Creating new release $RELEASE_TAG..."
+            gh release create "$RELEASE_TAG" \
+              --title "خزانة بيت القصيد — Open Arabic Poetry Dataset (${RELEASE_TAG})" \
+              --notes-file dist/RELEASE_NOTES.md \
+              --latest
+          fi
+
+          shopt -s nullglob
+          ASSETS=()
+          for f in dist/*; do
+            if [ "$(basename "$f")" != "RELEASE_NOTES.md" ]; then
+              ASSETS+=("$f")
+            fi
+          done
+          gh release upload "$RELEASE_TAG" "${ASSETS[@]}" --clobber

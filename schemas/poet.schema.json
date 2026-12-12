@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Hzifa33/bayt-al-qaseed-dataset/blob/main/schemas/poet.schema.json",
+  "title": "Bayt Al-Qaseed Poet Record",
+  "type": "object",
+  "required": [
+    "id",
+    "slug",
+    "era_id",
+    "era_name",
+    "name",
+    "name_vocalized",
+    "name_norm",
+    "poem_count",
+    "verse_count",
+    "bio"
+  ],
+  "properties": {
+    "id": { "type": "integer", "minimum": 1 },
+    "slug": { "type": "string" },
+    "era_id": { "type": "integer", "minimum": 1 },
+    "era_name": { "type": "string" },
+    "name": { "type": "string" },
+    "name_vocalized": { "type": "string" },
+    "name_norm": { "type": "string" },
+    "nickname": { "type": "string" },
+    "dates_hijri": { "type": "string" },
+    "dates_gregorian": { "type": "string" },
+    "poem_count": { "type": "integer", "minimum": 0 },
+    "verse_count": { "type": "integer", "minimum": 0 },
+    "bio": { "type": "string" }
+  }
+}

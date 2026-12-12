@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Hzifa33/bayt-al-qaseed-dataset/blob/main/schemas/poem.schema.json",
+  "title": "Bayt Al-Qaseed Poem Record",
+  "type": "object",
+  "required": [
+    "id",
+    "slug",
+    "title",
+    "poet_id",
+    "poet_name",
+    "era_id",
+    "era_name",
+    "meter_id",
+    "meter_name",
+    "rhyme_id",
+    "rhyme_letter",
+    "verse_count",
+    "has_diacritics",
+    "is_free_verse",
+    "verses"
+  ],
+  "properties": {
+    "id": { "type": "integer", "minimum": 1 },
+    "slug": { "type": "string" },
+    "title": { "type": "string" },
+    "title_norm": { "type": "string" },
+    "poet_id": { "type": "integer", "minimum": 1 },
+    "poet_name": { "type": "string" },
+    "era_id": { "type": "integer", "minimum": 1 },
+    "era_name": { "type": "string" },
+    "meter_id": { "type": "integer", "minimum": 1 },
+    "meter_name": { "type": "string" },
+    "theme_id": { "type": ["integer", "null"] },
+    "theme_name": { "type": "string" },
+    "rhyme_id": { "type": "integer", "minimum": 1 },
+    "rhyme_name": { "type": "string" },
+    "rhyme_letter": { "type": "string" },
+    "poem_type_id": { "type": ["integer", "null"] },
+    "poem_type_name": { "type": "string" },
+    "meter_note": { "type": "string" },
+    "verse_count": { "type": "integer", "minimum": 0 },
+    "has_diacritics": { "type": "boolean" },
+    "is_free_verse": { "type": "boolean" },
+    "verses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["sadr", "ajuz"],
+        "properties": {
+          "sadr": { "type": "string", "description": "First hemistich (صدر البيت)" },
+          "ajuz": { "type": "string", "description": "Second hemistich (عجز البيت), empty for single-line/free verse" }
+        }
+      }
+    }
+  }
+}

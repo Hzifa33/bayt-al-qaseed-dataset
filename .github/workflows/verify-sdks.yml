@@ -1,0 +1,81 @@
+name: Verify SDKs, Schemas & Samples
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'sdk/**'
+      - 'scripts/**'
+      - 'schemas/**'
+      - 'examples/**'
+      - 'samples/**'
+      - 'data/**'
+  pull_request:
+
+jobs:
+  verify:
+    name: Test Python & Node.js SDKs and JSON Schemas
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Verify Python scripts & SDK
+        run: |
+          python3 -m py_compile scripts/export_formats.py scripts/verify_exports.py sdk/python/bayt_qaseed.py
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          from sdk.python.bayt_qaseed import normalize_arabic, parse_verses, unpack_arabic
+
+          assert normalize_arabic("قِفَا نَبْكِ مِنْ ذِكْرَى حَبِيبٍ وَمَنْزِلِ") == "قفا نبك من ذكري حبيب ومنزل"
+          verses = parse_verses("أَلا هُبّي بِصَحنِكِ فَاَصبَحينا\tوَلا تُبقي خُمورَ الأَندَرينا")
+          assert len(verses) == 1 and verses[0]["sadr"].startswith("أَلا") and verses[0]["ajuz"].startswith("وَلا")
+
+          # Verify arabic1b round-trip for ASCII + Arabic + escaped Unicode
+          sample = "سَلامٌ\tعَلَيكُم — ✨\n"
+          packed = bytearray()
+          for ch in sample:
+              o = ord(ch)
+              if o < 0x7F:
+                  packed.append(o)
+              elif 0x0600 <= o <= 0x067F:
+                  packed.append(0x80 | (o - 0x0600))
+              else:
+                  eb = ch.encode("utf-8")
+                  packed.extend([0x7F, len(eb), *eb])
+          assert unpack_arabic(bytes(packed)) == sample
+
+          # Verify JSON schemas parse cleanly
+          for s in Path("schemas").glob("*.json"):
+              json.loads(s.read_text(encoding="utf-8"))
+          print("Python SDK & Schema tests passed!")
+          PY
+
+      - name: Verify Node.js SDK & Examples
+        run: |
+          node --check sdk/javascript/bayt_qaseed.mjs
+          node --check examples/node_poetry_api.mjs
+          node --input-type=module -e '
+            import assert from "node:assert/strict";
+            import { normalizeArabic, parseVerses, unpackArabic } from "./sdk/javascript/bayt_qaseed.mjs";
+
+            assert.equal(normalizeArabic("عَلَى قَدْرِ أَهْلِ العَزْمِ"), "علي قدر اهل العزم");
+            const v = parseVerses("صدر\tعجز\nسطر");
+            assert.equal(v.length, 2);
+            assert.equal(v[0].sadr, "صدر");
+            assert.equal(v[0].ajuz, "عجز");
+            assert.equal(v[1].ajuz, "");
+
+            const bytes = new Uint8Array([0x80 | (0x0633 - 0x0600), 0x09, 0x80 | (0x0645 - 0x0600)]);
+            assert.equal(unpackArabic(bytes), "س\tم");
+            console.log("Node.js SDK tests passed!");
+          '

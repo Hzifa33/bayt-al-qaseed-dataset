@@ -1,0 +1,24 @@
+# Build outputs & large downloaded corpus binaries (hosted in GitHub Releases)
+dist/
+downloads/
+*.db
+*.db.xz
+*.db.gz
+*.db.zst
+*.jsonl.zst
+*.jsonl.gz
+*.csv.zst
+*.csv.gz
+*.tar.zst
+*.txt.zst
+!samples/*.parquet
+*.parquet
+
+# Python / Node / OS artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+.DS_Store
+Thumbs.db
