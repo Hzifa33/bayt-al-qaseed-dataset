@@ -1,15 +1,15 @@
 <div align="center">
 
-<img src="assets/hero-banner.png" alt="Bayt Al-Qaseed Open Arabic Poetry Dataset" width="100%" />
+<img src="assets/hero-banner.png" alt="Bayt Al-Qaseed — Open Arabic Poetry Dataset" width="100%" />
 
-<h3>✦ Open Arabic Poetry Dataset for Developers, Web Apps & Arabic NLP / LLMs ✦</h3>
+<h3>✦ Bayt Al-Qaseed Arabic Poetry Dataset for Developers and Researchers ✦</h3>
 
 <p>
-  <a href="README.md">النسخة العربية (Arabic README)</a> &nbsp;•&nbsp;
-  <a href="https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/latest">Download Releases</a> &nbsp;•&nbsp;
-  <a href="https://github.com/Hzifa33/bayt-al-qaseed">Bayt Al-Qaseed Android App</a> &nbsp;•&nbsp;
-  <a href="docs/FORMATS.md">Format Guide</a> &nbsp;•&nbsp;
-  <a href="docs/ENCODING.md">Encoding Spec</a>
+  <a href="README.md">العربية</a> &nbsp;•&nbsp;
+  <a href="https://github.com/Hzifa33/bayt-al-qaseed-dataset/releases/tag/v1.0.0">Releases</a> &nbsp;•&nbsp;
+  <a href="https://github.com/Hzifa33/bayt-al-qaseed">Bayt Al-Qaseed App</a> &nbsp;•&nbsp;
+  <a href="docs/FORMATS.md">Formats</a> &nbsp;•&nbsp;
+  <a href="docs/ENCODING.md">Encoding</a>
 </p>
 
 </div>
@@ -18,36 +18,32 @@
 
 ## Overview
 
-**Bayt Al-Qaseed Dataset (`Hzifa33/bayt-al-qaseed-dataset`)** is the official public developer-focused data repository extracted from the **[Bayt Al-Qaseed](https://github.com/Hzifa33/bayt-al-qaseed)** offline Arabic poetry encyclopedia.
+This repository publishes the database of **[Bayt Al-Qaseed](https://github.com/Hzifa33/bayt-al-qaseed)** in standard, developer-ready formats for web applications, search engines, and Arabic NLP research.
 
-It packages **5,626,336 verses**, **338,134 deduplicated poems**, and **17,244 poets** across **13 literary eras**, **47 prosodic meters**, **33 rhymes**, **10 themes**, and a **127-emotion Feelings Atlas** — automatically converted, verified, and published in **8+ developer-ready formats** via **GitHub Actions**.
+The corpus contains **5,626,336 verses**, **338,134 poems**, and **17,244 poets** across **13 literary eras**, **47 meters**, **33 rhymes**, **10 themes**, and a **127-feeling atlas**. All release files are converted, verified, and published automatically via GitHub Actions.
 
-## Available Formats (GitHub Releases)
+Lightweight reference tables (`data/taxonomies/`) and a 100-poem sample (`samples/`) are committed directly to the repository for immediate inspection.
 
-| Format | Release Asset(s) | Ideal For |
-|---|---|---|
-| **Standard UTF-8 SQLite + FTS5** | `bayt-al-qaseed-plain.db.xz` | Web backends, desktop apps, SQL analytics, instant sub-5ms Arabic search (zero custom decoding) |
-| **Compact Mobile SQLite (`arabic1b`)** | `bayt-al-qaseed-compact.db.xz` | Flutter / Android / iOS offline apps (~190 MB) |
-| **NDJSON / JSONL** | `poems.jsonl.zst`, `poets.jsonl.gz`, `verses.jsonl.zst` | Streaming pipelines, Node.js, MongoDB, Elasticsearch, RAG & embeddings |
-| **Era-Partitioned JSON** | `poems-by-era-json.tar.zst`, `poets.json.gz`, `taxonomies.json` | Loading individual eras (Jahili, Abbasi, Andalusi, etc.) in web apps |
-| **Apache Parquet (Zstd)** | `poems.parquet`, `poets.parquet`, `verses.parquet` | DuckDB, Pandas, Polars, Spark, Hugging Face Datasets |
-| **RFC-4180 CSV** | `poems.csv.zst`, `poets.csv.gz`, `verses.csv.zst`, `featured_verses.csv` | PostgreSQL `COPY`, MySQL `LOAD DATA`, R, Excel |
-| **LLM Plain-Text Corpus** | `corpus-plain-text.txt.zst` | Arabic LLM pre-training, tokenizer training |
-| **Checksums & Manifest** | `manifest.json`, `SHA256SUMS.txt` | Reproducible pipelines & cryptographic integrity checks |
+## Release Formats (`v1.0.0`)
+
+| Format | Files | Size | Best For |
+|---|---|---:|---|
+| **SQLite (UTF-8 + FTS5)** | `bayt-al-qaseed-plain.db.xz` | `189 MB` | Apps, servers, and full-text Arabic search |
+| **SQLite (Compact)** | `bayt-al-qaseed-compact.db.xz` | `181 MB` | Mobile and storage-constrained environments |
+| **JSONL** | `poems.jsonl.zst`, `verses.jsonl.zst`, `poets.jsonl.gz` | `167` / `175` / `7.5 MB` | Streaming, Node.js, MongoDB, indexing |
+| **JSON** | `poems-by-era-json.tar.zst`, `poets.json.gz`, `taxonomies.json` | `162` / `7.5 MB` | Web apps and loading individual eras |
+| **Apache Parquet** | `poems.parquet`, `verses.parquet`, `poets.parquet` | `162` / `165` / `6.5 MB` | DuckDB, Pandas, Polars, Hugging Face Datasets |
+| **CSV** | `poems.csv.zst`, `verses.csv.zst`, `poets.csv.gz` | `153` / `161` / `7.2 MB` | PostgreSQL `COPY`, MySQL, analytics |
+| **Plain Text** | `corpus-plain-text.txt.zst` | `149 MB` | Arabic NLP and language model training |
 
 ## Quick Start
 
 ```bash
-# Download Standard SQLite (UTF-8 + FTS5)
 gh release download v1.0.0 -R Hzifa33/bayt-al-qaseed-dataset -p "bayt-al-qaseed-plain.db.xz" -D downloads/
 xz -d downloads/bayt-al-qaseed-plain.db.xz
-
-# Or run the zero-dependency sample API immediately (no download needed!)
-node examples/node_poetry_api.mjs
 ```
 
 ```python
-# Zero-dependency Python SDK (supports both Plain & Compact SQLite editions)
 from sdk.python.bayt_qaseed import BaytQaseedDB
 
 with BaytQaseedDB("downloads/bayt-al-qaseed-plain.db") as db:
@@ -56,20 +52,18 @@ with BaytQaseedDB("downloads/bayt-al-qaseed-plain.db") as db:
 ```
 
 ```python
-# Query 5.62M verses in <1s with DuckDB
 import duckdb
 duckdb.sql("SELECT era_name, COUNT(*) poems FROM 'downloads/poems.parquet' GROUP BY 1 ORDER BY 2 DESC").show()
 ```
 
-## Included Developer Kits
+## Repository Contents
 
-- `sdk/python/bayt_qaseed.py` — Unified Python SDK (Plain + Compact SQLite, Arabic normalizer, JSONL reader)
-- `sdk/javascript/bayt_qaseed.mjs` + `types.d.ts` — ESM Node.js + TypeScript SDK
-- `sdk/dart/arabic_codec.dart` — Reference Dart `arabic1b` codec
-- `schemas/` — SQLite, PostgreSQL, MySQL DDL + JSON Schemas
-- `scripts/` — Streaming multi-format exporter, QA verifier, PostgreSQL & MongoDB 1-command loaders
-- `data/taxonomies/` & `samples/` — Directly browsable JSON taxonomies and 100-poem multi-format samples
+- `sdk/` — Zero-dependency readers for Python, JavaScript/TypeScript, and Dart.
+- `schemas/` — DDL schemas for SQLite, PostgreSQL, MySQL, and JSON Schema definitions.
+- `scripts/` — Multi-format export pipeline, integrity verifier, and PostgreSQL/MongoDB loaders.
+- `examples/` — Ready-to-run DuckDB, Hugging Face, Node.js API, and SQL examples.
+- `data/taxonomies/` & `samples/` — Complete taxonomy JSONs and sample slices.
 
-## License & Attribution
+## License
 
-Code, scripts, schemas, and SDKs are licensed under the **[MIT License](LICENSE)**. See **[`DATA_NOTICE.md`](DATA_NOTICE.md)** for cultural heritage open-data guidance and BibTeX citation.
+Code, schemas, and SDKs are licensed under the **[MIT License](LICENSE)**. See **[`DATA_NOTICE.md`](DATA_NOTICE.md)** for corpus attribution and citation details.

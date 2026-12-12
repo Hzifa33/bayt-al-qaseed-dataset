@@ -109,25 +109,20 @@ jobs:
           tag = os.environ["RELEASE_TAG"]
 
           lines = [
-              f"## خزانة بيت القصيد — الإصدار المفتوح `{tag}`",
+              f"الإصدار **{tag}** من قاعدة بيانات **[بيت القصيد](https://github.com/Hzifa33/bayt-al-qaseed)** للمطوّرين والباحثين.",
               "",
-              f"حزمة بيانات الشعر العربي المفتوحة للمطوّرين وباحثي الذكاء الاصطناعي، مبنية ومُحقّقة آلياً من مستودع **[Hzifa33/bayt-al-qaseed](https://github.com/Hzifa33/bayt-al-qaseed)**.",
+              f"يضمّ هذا الإصدار **`{c['verses']:,}` بيتاً شعرياً** و**`{c['poems']:,}` قصيدة** لـ **`{c['poets']:,}` شاعراً وشاعرة** عبر **`{c['eras']}` عصراً** و**`{c['meters']}` بحراً** و**`{c['rhymes']}` رويّاً** و**`{c['themes']}` أغراض** و**`{c['feelings']}` شعوراً**، متاحةً بصيغ `SQLite` و`JSONL` و`JSON` و`Parquet` و`CSV` والنصّ الصريح.",
               "",
-              f"- **الأبيات الشعرية:** `{c['verses']:,}` بيتاً",
-              f"- **القصائد الكاملة:** `{c['poems']:,}` قصيدة",
-              f"- **الشعراء والشاعرات:** `{c['poets']:,}` شاعراً",
-              f"- **التصنيفات:** `{c['eras']}` عصراً · `{c['meters']}` بحراً · `{c['rhymes']}` رويّاً · `{c['themes']}` أغراض · `{c['feelings']}` شعوراً · `{c['featured_verses']}` من عيون الشعر",
+              "### الملفات المتوفرة",
               "",
-              "### الملفات المتوفرة في هذا الإصدار",
-              "",
-              "| الملف | الحجم | بصمة التحقّق `SHA-256` (أول 16 خانة) |",
+              "| الملف | الحجم | `SHA-256` |",
               "|---|---:|---|",
           ]
           for a in m["assets"]:
               lines.append(f"| `{a['name']}` | `{a['size_mb']:.2f} MB` | `{a['sha256'][:16]}…` |")
           lines += [
               "",
-              "### التحقّق من سلامة الملفات بعد التحميل",
+              "### التحقّق من سلامة الملفات",
               "```bash",
               "sha256sum -c SHA256SUMS.txt",
               "```",
@@ -150,12 +145,12 @@ jobs:
           if gh release view "$RELEASE_TAG" >/dev/null 2>&1; then
             echo "Updating existing release $RELEASE_TAG..."
             gh release edit "$RELEASE_TAG" \
-              --title "خزانة بيت القصيد — Open Arabic Poetry Dataset (${RELEASE_TAG})" \
+              --title "قاعدة بيانات بيت القصيد ${RELEASE_TAG}" \
               --notes-file dist/RELEASE_NOTES.md
           else
             echo "Creating new release $RELEASE_TAG..."
             gh release create "$RELEASE_TAG" \
-              --title "خزانة بيت القصيد — Open Arabic Poetry Dataset (${RELEASE_TAG})" \
+              --title "قاعدة بيانات بيت القصيد ${RELEASE_TAG}" \
               --notes-file dist/RELEASE_NOTES.md \
               --latest
           fi
